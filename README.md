@@ -1,19 +1,19 @@
 <div align="center">
 
-<a href="https://amaan-naleem.onrender.com/">
+<a href="https://amaannaleem.dev/">
   <img src="assets/header.svg" width="100%" alt="Amaan Naleem · Full-Stack Java Developer · Open to internships">
 </a>
 
 <br>
 
-<a href="https://amaan-naleem.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-amaan--naleem.onrender.com-C9A96E?style=for-the-badge&logo=googlechrome&logoColor=0d1117&labelColor=f5f0e8" alt="Portfolio"></a>
+<a href="https://amaannaleem.dev/"><img src="https://img.shields.io/badge/Portfolio-amaannaleem.dev-C9A96E?style=for-the-badge&logo=googlechrome&logoColor=0d1117&labelColor=f5f0e8" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/amaan-naleem-developer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:amaannaleemlink2006@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=C9A96E" alt="Email"></a>
 <img src="https://komarev.com/ghpvc/?username=Amaan-Naleem&color=C9A96E&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views">
 
 <br><br>
 
-<a href="https://amaan-naleem.onrender.com/">
+<a href="https://amaannaleem.dev/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2600&pause=900&color=C9A96E&center=true&vCenter=true&width=720&lines=I+build+full-stack+web+apps+with+Java+and+Hibernate;Secure+back-ends%2C+clean+UIs%2C+real+deployments;Android+apps+with+Firebase;Currently+looking+for+a+software+engineering+internship" alt="Typing intro">
 </a>
 
@@ -30,7 +30,7 @@ public class AmaanNaleem {
     String   education  = "BSc (Hons) Software Engineering · Birmingham City University";
     String   location   = "Galle, Sri Lanka";
     String[] focus      = { "Jakarta EE", "Hibernate", "Android", "Web Development" };
-    String   portfolio  = "https://amaan-naleem.onrender.com/";
+    String   portfolio  = "https://amaannaleem.dev/";
     boolean  openToWork = true;
 
     public String currentGoal() {
@@ -66,8 +66,8 @@ public class AmaanNaleem {
 
 <br>
 
-<a href="https://amaan-naleem.onrender.com/">
-  <img src="assets/portfolio.svg" width="100%" alt="Explore my projects and work at amaan-naleem.onrender.com">
+<a href="https://amaannaleem.dev/">
+  <img src="assets/portfolio.svg" width="100%" alt="Explore my projects and work at amaannaleem.dev">
 </a>
 
 <img src="assets/title-stats.svg" width="100%" alt="04 GitHub Activity">
@@ -94,7 +94,7 @@ The fastest way to see what I can do is my portfolio. The fastest way to reach m
 
 <br>
 
-<a href="https://amaan-naleem.onrender.com/"><img src="https://img.shields.io/badge/Visit_my_portfolio-C9A96E?style=for-the-badge&logo=googlechrome&logoColor=0d1117" alt="Visit my portfolio"></a>
+<a href="https://amaannaleem.dev/"><img src="https://img.shields.io/badge/Visit_my_portfolio-C9A96E?style=for-the-badge&logo=googlechrome&logoColor=0d1117" alt="Visit my portfolio"></a>
 <a href="https://www.linkedin.com/in/amaan-naleem-developer"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
 <a href="mailto:amaannaleemlink2006@gmail.com"><img src="https://img.shields.io/badge/Send_an_email-0d1117?style=for-the-badge&logo=gmail&logoColor=C9A96E" alt="Send an email"></a>
 
